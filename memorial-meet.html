@@ -39,7 +39,7 @@ gallery:
  <section class="padded bg-texture m-p"> 
     <div class="centered">
         <h1 class="uppercase padded-rl md-text sm-text-sm editable sm-padded-t">
-            All aboard for <br /><br />Willow Creek Railroad's<br /><br /> <span class="xxl-text green-text margin-t-sm shadow-tx">Annual Memorial Meet<br /><br /></span>June 26 - 28, 2026
+            SAVE THE DATES for <br /><br />Willow Creek Railroad's<br /><br /> <span class="xxl-text green-text margin-t-sm shadow-tx">Annual Memorial Meet<br /><br /></span>June 25-27, 2027
         </h1>
         <!-- <div class="padded-xs centered"><img src="/images/50-logo.jpg" class="img-circle h-img-150" /></div> -->
         <!-- <h2 class="uppercase sm-text editable thin sm-text-sm jost"></h2> -->
@@ -55,7 +55,9 @@ gallery:
         <div class="col-1 mobile-hide"></div>
     </div>
     <div class="padded-x-lg">
-        <h3 class="tx-underlined uppercase sm-text editable">The Details:</h3>
+        <h3 class="tx-underlined uppercase sm-text editable">
+            The Details:
+        </h3>
         <ul>
             <li class="anniversary-li-two editable sm-text-sm">
                 Spend the day riding trains with friends and family.
@@ -64,7 +66,7 @@ gallery:
                 Private tours will be available around Willow Creek.
             </li>
             <li class="anniversary-li-two editable sm-text-sm">
-                Bring your own picnic lunch + grab a drink from <a href="https://www.facebook.com/profile.php?id=61558343041987">Tate's Coffee and Juice Bar</a>.&nbsp;
+                Bring your own picnic lunch.&nbsp;
             </li>
             <li class="anniversary-li-two editable sm-text-sm">
                 Trolley rides will be available at the Trolley Museum.&nbsp;
@@ -81,9 +83,11 @@ gallery:
 
  <!-- -------------------HOBBYIST SECTION -------------- -->
   <section class="padded sm-padded-lg">
-    <h3 class="centered editable md-text">Live Steam Hobbyists</h3>
+    <h3 class="centered editable md-text">
+        Live Steam Hobbyists
+    </h3>
     <p class="centered margin-b-sm margin-t"> 
-        <a class="btn-green centered editable" target="_blank" href="https://secure.lglforms.com/form_engine/s/IyXOMMv1AvlrMeFqzUi1eg" title="Register Now">
+        <a class="btn-green centered editable" title="Register in 2027">
             Live Steam Visitor Registration
         </a>
     </p>
@@ -99,7 +103,7 @@ gallery:
         <div class="col-4_sm-12 day-1">
             <div class="padded-lg tall-70">
                 <h2 class="uppercase centered md-text editable">
-                    Fri. June 26
+                    Fri. June 25, 2027
                 </h2>
                 <ul class="anniversary-li">
                     <li class="editable">
@@ -118,7 +122,7 @@ gallery:
         <div class="col-4_sm-12 day-2">
             <div class="padded-lg tall-70">
                 <h2 class="uppercase centered md-text editable">
-                    Sat. June 27
+                    Sat. June 26, 2027
                 </h2>
                 <ul class="anniversary-li">
                     <li class="editable">
@@ -131,7 +135,7 @@ gallery:
                         Partner museum tours + trolley rides
                     </li>
                     <li class="editable">
-                        46th Annual <a href="https://www.antiquepowerland.com/events/branch-15-family-fun-day-and-swap-meet" target="_blank" rel="noopener">Branch 15 Swap Meet&nbsp;</a>
+                        47th Annual <a href="https://www.antiquepowerland.com/events/branch-15-family-fun-day-and-swap-meet" target="_blank" rel="noopener">Branch 15 Swap Meet&nbsp;</a>
                     </li>
                 </ul>
             </div>
@@ -139,7 +143,7 @@ gallery:
         <div class="col-4_sm-12 day-3">
             <div class="padded-lg tall-70">
                 <h2 class="uppercase centered md-text editable">
-                    Sun. June 28
+                    Sun. June 27, 2027
                 </h2>
                 <ul class="anniversary-li">
                     <li class="editable">
@@ -152,13 +156,15 @@ gallery:
                         Partner museum tours + trolley rides&nbsp;
                     </li>
                     <li class="editable">
-                        46th Annual <a href="https://www.antiquepowerland.com/events/branch-15-family-fun-day-and-swap-meet" target="_blank" rel="noopener">Branch 15 Swap Meet&nbsp;</a>
+                        47th Annual <a href="https://www.antiquepowerland.com/events/branch-15-family-fun-day-and-swap-meet" target="_blank" rel="noopener">Branch 15 Swap Meet&nbsp;</a>
                     </li>
                 </ul>
             </div>
         </div>
     </div>
-    <p class="centered editable margin-t margin-t-md margin-b">For information on the event and to say up to date follow us on <a href="https://www.facebook.com/groups/52926956692" target="_blank">Facebook</a>. To learn our operating rules <a href="/operating-info.html" target="_blank">click here.</a></p>
+    <p class="centered editable margin-t margin-t-md margin-b">
+        For information on the event and to say up to date follow us on <a href="https://www.facebook.com/groups/52926956692" target="_blank" rel="noopener">Facebook</a>. To learn our operating rules <a href="/operating-info.html" target="_blank" rel="noopener">click here.</a>
+    </p>
   </section>
 
 <!-- --------------------MERCH SECTION------------------ -->
@@ -185,7 +191,9 @@ gallery:
         {% for item in page.gallery-two %}
         <div class="slider-item">
             <!-- can use aria lable inplace of alt -->
-            <div role="img" alt="{{item.image-alt-text}}" class="bg-image-index tall-70 {{item.image-position}} editable" style="background-image: url('{{item.gallery_image}}');"></div>
+            <div role="img" alt="{{item.image-alt-text}}" class="bg-image-index tall-70 {{item.image-position}} editable" style="background-image: url('{{item.gallery_image}}');">
+                <p></p>
+            </div>
         </div>
         {% endfor %}
     </div>
@@ -196,7 +204,9 @@ gallery:
         {% for item in page.gallery-two %}
         <div class="slider-item">
             <!-- can use aria lable inplace of alt -->
-            <div role="img" alt="{{item.image-alt-text}}" class="bg-image-index tall-40 sm-tall-50 {{item.image-position}} editable" style="background-image: url('{{item.gallery_image}}');"></div>
+            <div role="img" alt="{{item.image-alt-text}}" class="bg-image-index tall-40 sm-tall-50 {{item.image-position}} editable" style="background-image: url('{{item.gallery_image}}');">
+                <p></p>
+            </div>
         </div>
         {% endfor %}
     </div>
@@ -214,8 +224,12 @@ gallery:
         {% endfor %}
     </div>
     <div class="col-5_sm-12 padded">
-        <h3 class="sm-text underlined-yellow editable">50 Years of Railroading: 1975-2025</h3>
-        <p class="editable thin">Willow Creek Railroad Museum was started by just two individuals in 1975. Now, our membership includes almost 100 people. We give 15,000 train rides to the public annually, as one of fourteen museums and attractions at Powerland Heritage Park. We hope you will join us in celebrating 50 years of railroading history this summer!</p>
+        <h3 class="sm-text underlined-yellow editable">
+            50 Years of Railroading: 1975-2025
+        </h3>
+        <p class="editable thin">
+            Willow Creek Railroad Museum was started by just two individuals in 1975. Now, our membership includes almost 100 people. We give 15,000 train rides to the public annually, as one of fourteen museums and attractions at Powerland Heritage Park. We hope you will join us in celebrating 50 years of railroading history this summer!
+        </p>
     </div>
 </section>
 
